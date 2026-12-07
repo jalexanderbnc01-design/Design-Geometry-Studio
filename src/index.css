@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #141619;
+  --panel: #1b1e23;
+  --panel2: #25292f;
+  --line: #343940;
+  --text: #e7e9ed;
+  --muted: #a4adb8;
+  --accent: #83ded0;
+  --green: #b3db83;
+  --orange: #e9ba80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* CAD Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #14171b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2f353d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #464f5b;
+}
+
+/* CAD Sliders */
+input[type="range"] {
+  accent-color: #83ded0;
+  cursor: pointer;
+}
+
+/* CAD Canvas Dot/Grid Background */
+.cad-canvas-bg {
+  background-color: #111416;
+  background-image:
+    linear-gradient(#1c2026 1px, transparent 1px),
+    linear-gradient(90deg, #1c2026 1px, transparent 1px);
+  background-size: 20px 20px;
+}

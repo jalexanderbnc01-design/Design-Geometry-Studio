@@ -1,0 +1,6 @@
+{
+  "name": "XELIME / Design Geometry Studio",
+  "description": "Professional CAD-style design geometry studio for pattern reconstruction, vector inspection, AI design generation, and 3D flat panel previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
